@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="weather-container">
+
+        <header>
+            <h1>🌤 Weather App</h1>
+            <p>Check the weather anywhere in the world</p>
+        </header>
+
+        <!-- City Search -->
+        <form class="search-box" id="searchForm">
+
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+                required
+            >
+
+            <button type="submit" id="searchButton">
+                Search
+            </button>
+
+        </form>
+
+        <!-- Status Message -->
+        <p id="message" role="status" aria-live="polite"></p>
+
+        <!-- Weather Information -->
+        <div class="weather-card" id="weatherCard">
+
+            <h2 id="cityName">Search for a city</h2>
+
+            <div class="weather-icon" id="weatherIcon">
+                🌍
+            </div>
+
+            <h1 id="temperature">--°C</h1>
+
+            <p id="description">
+                Weather information will appear here
+            </p>
+
+            <!-- Weather Details -->
+            <div class="weather-details">
+
+                <div class="detail">
+                    <span>💧</span>
+                    <h3>Humidity</h3>
+                    <p id="humidity">--%</p>
+                </div>
+
+                <div class="detail">
+                    <span>🌬️</span>
+                    <h3>Wind Speed</h3>
+                    <p id="wind">-- km/h</p>
+                </div>
+
+                <div class="detail">
+                    <span>🌡️</span>
+                    <h3>Feels Like</h3>
+                    <p id="feelsLike">--°C</p>
+                </div>
+
+                <div class="detail">
+                    <span>🌧️</span>
+                    <h3>Precipitation</h3>
+                    <p id="precipitation">-- mm</p>
+                </div>
+
+            </div>
+
+            <p class="updated" id="updated"></p>
+
+        </div>
+
+        <footer>
+            <p>Weather data powered by Open-Meteo</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
